@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:minoshroom",
+  "spawner": "twilightforest:minoshroom_boss_spawner",
+  "structure": "twilightforest:labyrinth"
+}

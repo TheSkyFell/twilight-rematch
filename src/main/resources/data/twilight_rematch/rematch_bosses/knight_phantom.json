@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:knight_phantom",
+  "spawner": "twilightforest:knight_phantom_boss_spawner",
+  "structure": "twilightforest:knight_stronghold"
+}

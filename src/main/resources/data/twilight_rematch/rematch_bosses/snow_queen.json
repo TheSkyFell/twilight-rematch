@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:snow_queen",
+  "spawner": "twilightforest:snow_queen_boss_spawner",
+  "structure": "twilightforest:aurora_palace"
+}

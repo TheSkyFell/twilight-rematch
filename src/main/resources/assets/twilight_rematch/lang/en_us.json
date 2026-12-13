@@ -1,0 +1,12 @@
+{
+  "item.twilight_rematch.rematch_sigil": "Rematch Sigil",
+  "item.twilight_rematch.rematch_sigil.tooltip": "Use inside a conquered Twilight Forest boss lair to bring its boss back.",
+  "item.twilight_rematch.incomplete_rematch_sigil": "Incomplete Rematch Sigil",
+  "message.twilight_rematch.success": "%s will return when you come near.",
+  "message.twilight_rematch.not_in_lair": "This only works inside a Twilight Forest boss lair.",
+  "message.twilight_rematch.not_conquered": "%s hasn't been defeated here yet.",
+  "message.twilight_rematch.boss_alive": "%s is still here.",
+  "message.twilight_rematch.already": "%s's spawner is already back.",
+  "message.twilight_rematch.blocked": "Something is in the way at %s. Clear it and try again.",
+  "message.twilight_rematch.unknown": "%s isn't installed."
+}

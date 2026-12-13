@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:lich",
+  "spawner": "twilightforest:lich_boss_spawner",
+  "structure": "twilightforest:lich_tower"
+}

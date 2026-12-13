@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:naga",
+  "spawner": "twilightforest:naga_boss_spawner",
+  "structure": "twilightforest:naga_courtyard"
+}

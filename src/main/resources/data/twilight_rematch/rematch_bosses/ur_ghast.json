@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:ur_ghast",
+  "spawner": "twilightforest:ur_ghast_boss_spawner",
+  "structure": "twilightforest:dark_tower"
+}

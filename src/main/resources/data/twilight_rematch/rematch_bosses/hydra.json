@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:hydra",
+  "spawner": "twilightforest:hydra_boss_spawner",
+  "structure": "twilightforest:hydra_lair"
+}

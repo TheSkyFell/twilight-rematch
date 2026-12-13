@@ -1,0 +1,37 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+issueTrackerURL="https://github.com/TheSkyFell/twilight-rematch/issues"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+displayURL="https://github.com/TheSkyFell/twilight-rematch"
+authors="${mod_authors}"
+credits="Made for the Create: Mint & Machine modpack"
+description='''
+Fight The Twilight Forest's bosses again. Use a Rematch Sigil inside a conquered boss lair and the boss's spawner comes back where the boss first appeared, and the lair is no longer marked as conquered. Made with Create, Botania, or a crafting table when neither is installed.
+'''
+
+[[dependencies.${mod_id}]]
+    modId="neoforge"
+    type="required"
+    versionRange="${neo_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+# Written against The Twilight Forest 4.8 (1.21.1).
+[[dependencies.${mod_id}]]
+    modId="twilightforest"
+    type="required"
+    versionRange="[4.8,)"
+    ordering="AFTER"
+    side="BOTH"

@@ -1,0 +1,5 @@
+{
+  "entity": "twilightforest:alpha_yeti",
+  "spawner": "twilightforest:alpha_yeti_boss_spawner",
+  "structure": "twilightforest:yeti_cave"
+}
